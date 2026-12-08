@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.video_only.mp4
+.vscode/
+.idea/

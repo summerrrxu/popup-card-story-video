@@ -1,0 +1,12 @@
+{
+  "name": "popup-card-story-video",
+  "displayName": "Pop-Up Card Story Video",
+  "version": "3.0.0",
+  "description": "Turn personal photos and short story prompts into a multi-scene minimalist dot-eye 3D pop-up card story video with bundled visual & video style references, strict anti-drift guardrails, two clear video paths (Option 1: AI Video Generation for best quality / Option 2: Free Local 2.5D Multi-Pose Cutout Stop-Motion), 3D page-flip transitions, light music, and matching 16:9 / 4:3 / 3:4 video covers.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "我想用两人的照片做一个极简豆豆眼立体卡片风格的多场景回忆视频，先一起沟通分镜内容",
+    "把我们这几段立体卡片视频用 3D 翻页转场拼接成完整成片，并保留分段轻音乐",
+    "帮我把立体卡片人物做成 16:9、4:3 和 3:4 三套极简现代风视频封面"
+  ]
+}
